@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f3324"/><stop offset="1" stop-color="#0a120c"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fd27a"/><stop offset="1" stop-color="#2f8a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <!-- faint HUD grid -->
+  <g stroke="#6fd27a" stroke-opacity="0.08" stroke-width="2">
+    <line x1="0" y1="64" x2="256" y2="64"/><line x1="0" y1="128" x2="256" y2="128"/><line x1="0" y1="192" x2="256" y2="192"/>
+    <line x1="64" y1="0" x2="64" y2="256"/><line x1="128" y1="0" x2="128" y2="256"/><line x1="192" y1="0" x2="192" y2="256"/>
+  </g>
+  <!-- targeting brackets -->
+  <g fill="none" stroke="#ff8a1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="40,80 40,40 80,40"/><polyline points="176,40 216,40 216,80"/>
+    <polyline points="216,176 216,216 176,216"/><polyline points="80,216 40,216 40,176"/>
+  </g>
+  <!-- paw print -->
+  <g fill="url(#g)">
+    <path d="M128 124 C 152 124 180 154 180 174 C 180 193 163 199 150 195 C 140 192 135 188 128 188 C 121 188 116 192 106 195 C 93 199 76 193 76 174 C 76 154 104 124 128 124 Z"/>
+    <ellipse cx="84" cy="114" rx="15" ry="20" transform="rotate(-22 84 114)"/>
+    <ellipse cx="111" cy="86" rx="15" ry="21" transform="rotate(-6 111 86)"/>
+    <ellipse cx="145" cy="86" rx="15" ry="21" transform="rotate(6 145 86)"/>
+    <ellipse cx="172" cy="114" rx="15" ry="20" transform="rotate(22 172 114)"/>
+  </g>
+  <circle cx="200" cy="56" r="0" fill="none"/>
+</svg>

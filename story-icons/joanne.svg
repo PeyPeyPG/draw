@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1f5c"/><stop offset="1" stop-color="#140920"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#9be7c4" stop-opacity="0.35"/><stop offset="1" stop-color="#9be7c4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#d9cdb8"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <circle cx="128" cy="138" r="100" fill="url(#halo)"/>
+  <!-- spirit wisps -->
+  <g fill="#9be7c4" fill-opacity="0.75">
+    <path d="M46 176 C 34 160, 40 140, 54 134 C 66 140, 70 158, 60 172 C 56 180, 50 186, 46 196 C 44 188, 48 182, 46 176 Z"/>
+    <path d="M206 160 C 196 148, 200 132, 212 128 C 222 132, 224 146, 216 158 C 212 164, 208 168, 206 176 C 204 170, 208 166, 206 160 Z"/>
+  </g>
+  <g fill="#140920"><circle cx="50" cy="150" r="2.5"/><circle cx="58" cy="150" r="2.5"/><circle cx="208" cy="142" r="2.2"/><circle cx="215" cy="142" r="2.2"/></g>
+  <!-- skull -->
+  <path d="M128 70 C 162 70, 184 94, 184 124 C 184 142, 176 152, 166 158 L 164 190 C 164 198, 156 204, 148 204 L 108 204 C 100 204, 92 198, 92 190 L 90 158 C 80 152, 72 142, 72 124 C 72 94, 94 70, 128 70 Z" fill="url(#bone)"/>
+  <ellipse cx="106" cy="128" rx="17" ry="19" fill="#1c0e2c"/>
+  <ellipse cx="150" cy="128" rx="17" ry="19" fill="#1c0e2c"/>
+  <circle cx="107" cy="131" r="5" fill="#9be7c4"/>
+  <circle cx="151" cy="131" r="5" fill="#9be7c4"/>
+  <path d="M128 148 L 136 164 L 120 164 Z" fill="#1c0e2c"/>
+  <g stroke="#1c0e2c" stroke-width="3" stroke-linecap="round">
+    <line x1="104" y1="180" x2="152" y2="180"/>
+    <line x1="112" y1="174" x2="112" y2="194"/><line x1="122" y1="174" x2="122" y2="196"/>
+    <line x1="134" y1="174" x2="134" y2="196"/><line x1="144" y1="174" x2="144" y2="194"/>
+  </g>
+  <!-- top hat -->
+  <g transform="rotate(-8 128 70)">
+    <ellipse cx="128" cy="76" rx="66" ry="11" fill="#0d0d0d"/>
+    <path d="M94 76 L 98 22 C 98 18, 102 16, 106 16 L 150 16 C 154 16, 158 18, 158 22 L 162 76 Z" fill="#141414"/>
+    <rect x="96" y="56" width="64" height="12" fill="#7b3fb3"/>
+    <path d="M150 52 C 158 44, 168 46, 170 54 C 164 54, 158 56, 154 62 Z" fill="#c8372d"/>
+  </g>
+</svg>
