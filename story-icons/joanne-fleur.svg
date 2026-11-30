@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1f5c"/><stop offset="1" stop-color="#140920"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe39a"/><stop offset="0.5" stop-color="#d9a441"/><stop offset="1" stop-color="#8f5f19"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffcf6b" stop-opacity="0.25"/><stop offset="1" stop-color="#ffcf6b" stop-opacity="0"/></radialGradient>
+    <g id="claws">
+      <path d="M150 18 C 140 84 112 148 66 214 C 128 150 160 86 150 18 Z"/>
+      <path d="M180 26 C 170 92 142 156 96 222 C 158 158 190 94 180 26 Z"/>
+      <path d="M210 36 C 200 102 172 166 126 232 C 188 168 220 104 210 36 Z"/>
+    </g>
+    <mask id="cut">
+      <rect width="256" height="256" fill="#fff"/>
+      <g fill="#000" transform="translate(-6 0) scale(1.0)"><use href="#claws"/></g>
+    </mask>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <circle cx="128" cy="124" r="100" fill="url(#halo)"/>
+  <!-- fleur-de-lis, cut by claws -->
+  <g mask="url(#cut)" fill="url(#gold)" stroke="#5a3a0c" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M128 26 C 148 52 158 80 152 106 C 148 122 140 132 128 142 C 116 132 108 122 104 106 C 98 80 108 52 128 26 Z"/>
+    <path id="lp" d="M120 146 C 98 140 76 120 68 98 C 62 82 50 76 40 84 C 30 92 34 108 48 110 C 44 102 50 94 58 98 C 68 104 66 126 82 142 C 92 152 106 156 120 154 Z"/>
+    <path d="M136 146 C 158 140 180 120 188 98 C 194 82 206 76 216 84 C 226 92 222 108 208 110 C 212 102 206 94 198 98 C 188 104 190 126 174 142 C 164 152 150 156 136 154 Z"/>
+    <rect x="80" y="146" width="96" height="16" rx="6"/>
+    <path d="M128 164 C 118 180 114 196 128 216 C 142 196 138 180 128 164 Z"/>
+    <path d="M114 164 C 102 176 88 180 76 176 C 84 190 102 192 118 180 Z"/>
+    <path d="M142 164 C 154 176 168 180 180 176 C 172 190 154 192 138 180 Z"/>
+  </g>
+  <!-- scratch glow -->
+  <g fill="#b8231f" fill-opacity="0.35" transform="translate(-6 0)"><use href="#claws"/></g>
+</svg>
